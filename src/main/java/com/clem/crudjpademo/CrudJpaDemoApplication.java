@@ -34,7 +34,7 @@ public class CrudJpaDemoApplication {
 //            deleteCourseAndReviews(appDAO);
 //            createStudentAndCourse(appDAO);
 //            findCourseAndStudent(appDAO);
-            findStudentAndCourse(appDAO);
+//            findStudentAndCourse(appDAO);
         };
     }
 
